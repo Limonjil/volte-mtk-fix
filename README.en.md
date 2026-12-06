@@ -11,7 +11,7 @@ every boot, and says so in the log when it cannot.**
 ![Arch](https://img.shields.io/badge/arch-arm64-lightgrey)
 ![Module](https://img.shields.io/badge/module-v3.0-orange)
 ![Tests](https://img.shields.io/badge/tests-29%20passing-brightgreen)
-![License](https://img.shields.io/badge/license-MIT-blue)
+![License](https://img.shields.io/badge/license-GPL--3.0-blue)
 
 [Русский](README.md) · **English**
 
@@ -117,7 +117,7 @@ stops the watchdog and removes the APK **only if the module installed it** (mark
   reinits did not help, the watchdog gave up, and only a reboot brought IMS back. The module does not fix
   that — it stops hammering the stack.
 - **Your carrier matters more than the module.** If VoLTE is not provisioned on the SIM, nothing here helps.
-- **The APK is proprietary MTK code.** It is bundled so the module works out of the box; the MIT license does
+- **The APK is proprietary MTK code.** It is bundled so the module works out of the box; the GPL-3.0 license does
   not cover it (see `PROVENANCE.md`).
 
 ## Compatibility
@@ -163,5 +163,9 @@ every three minutes — it is gone in v3.0.
 
 ## License
 
-MIT — see [LICENSE](LICENSE). It does not cover `module/files/com.mediatek.ims.apk`,
-which is a proprietary MediaTek file taken from the device's stock firmware.
+GPL-3.0 — see [LICENSE](LICENSE). © 2026 Limonjil.
+
+It covers the scripts, `module.prop` and the documentation. It does **not** cover
+`module/files/com.mediatek.ims.apk`: that is a proprietary MediaTek file from stock
+firmware, shipped as a separate component "as is" — GPL-3.0 forbids distributing
+non-free code as part of the work.

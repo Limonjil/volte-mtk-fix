@@ -10,7 +10,7 @@
 ![Arch](https://img.shields.io/badge/arch-arm64-lightgrey)
 ![Module](https://img.shields.io/badge/module-v3.0-orange)
 ![Tests](https://img.shields.io/badge/tests-29%20passing-brightgreen)
-![License](https://img.shields.io/badge/license-MIT-blue)
+![License](https://img.shields.io/badge/license-GPL--3.0-blue)
 
 **Русский** · [English](README.en.md)
 
@@ -114,7 +114,7 @@ cmd phone ims get-ims-service -s 1 -d        # ждём com.mediatek.ims
 - **IMS «умер» — только ребут.** Наблюдение за сутки: IMS-PDN пропадал 6 раз, три reinit не помогли,
   вотчдог сдался, и поднял IMS только ребут. Модуль это не лечит — он перестаёт долбить стек.
 - **Оператор и SIM важнее модуля.** Если VoLTE не подключён у оператора — не заработает ничего.
-- **APK — проприетарный MTK.** Лежит в модуле, чтобы он работал «из коробки»; лицензия MIT на него не распространяется (см. `PROVENANCE.md`).
+- **APK — проприетарный MTK.** Лежит в модуле, чтобы он работал «из коробки»; лицензия GPL-3.0 на него не распространяется (см. `PROVENANCE.md`).
 
 ## Совместимость
 
@@ -159,5 +159,9 @@ IMS каждые 3 минуты, — в v3.0 его больше нет.
 
 ## Лицензия
 
-MIT — см. [LICENSE](LICENSE). Она не покрывает `module/files/com.mediatek.ims.apk`:
-это проприетарный файл MediaTek, взятый со стоковой прошивки устройства.
+GPL-3.0 — см. [LICENSE](LICENSE). © 2026 Limonjil.
+
+Лицензия распространяется на скрипты, `module.prop` и документацию. Она **не**
+покрывает `module/files/com.mediatek.ims.apk`: это проприетарный файл MediaTek со
+стоковой прошивки, он поставляется отдельным компонентом «как есть» — GPL-3.0
+запрещает включать несвободный код в состав работы.
