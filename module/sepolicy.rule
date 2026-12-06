@@ -1,0 +1,9 @@
+# com.mediatek.ims runs in u:r:radio:s0 on a GSI (on stock MTK it has its own
+# mtk_ims domain). Without this it cannot read its own vendor properties, which
+# fall under the generic "persist.vendor." / "ro.vendor." prefixes:
+#   u:object_r:vendor_default_prop:s0
+# No trailing semicolon: magiskpolicy prints "Syntax error" and exits 0, so the
+# whole file would be silently dropped. One statement per line.
+# MTK-specific types are applied separately from post-fs-data.sh, because they
+# do not exist on non-MediaTek devices.
+allow radio vendor_default_prop file { read open getattr map }

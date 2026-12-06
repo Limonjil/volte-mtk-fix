@@ -1,0 +1,6 @@
+id=volte_mtk_fix
+name=VoLTE/IMS auto-fix (MediaTek, GSI A15+)
+version=v3.0
+versionCode=30
+author=Limonjil
+description=VoLTE for MediaTek GSIs on Android 15+: IMS APN per active PLMN, VoLTE props, MTK dynamic-IMS switch, IMS-service binding check, bounded watchdog (3 repairs per boot, no kills). Magisk / KernelSU / APatch. Requires an MTK device AND a GSI whose IMS overlay points at com.mediatek.ims (e.g. phh mtkims); otherwise the log says SKIP/ERROR instead of pretending. Uninstall restores every change it can.

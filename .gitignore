@@ -1,0 +1,7 @@
+dist/
+backup/
+logs/
+attic/
+review/
+.metrics/
+*.zip
